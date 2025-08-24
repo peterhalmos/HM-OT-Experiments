@@ -1,0 +1,3 @@
+[submodule "vendor/main"]
+	path = vendor/main
+	url = https://github.com/raphael-group/HM-OT
